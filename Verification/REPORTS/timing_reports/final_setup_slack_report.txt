@@ -1,0 +1,24 @@
+=========================================
+FINAL SETUP TIMING REPORT
+=========================================
+
+Project Name : FPGA_CNN_Cancer_Detection
+
+Clock Name   : clk
+
+Timing Model : Slow 1100mV 85C
+
+Setup Slack  : +4.135 ns
+
+TNS          : 0.000
+
+Status       : PASSED
+
+Observation:
+
+Positive setup slack indicates that all
+data paths meet setup timing requirements.
+
+No setup timing violations were observed.
+
+=========================================

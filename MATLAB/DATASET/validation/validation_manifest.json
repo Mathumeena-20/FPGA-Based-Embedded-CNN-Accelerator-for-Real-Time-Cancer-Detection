@@ -1,0 +1,5 @@
+{
+"dataset":"Validation Dataset",
+"total_images":4,
+"classes":["Cancer","Normal"]
+}

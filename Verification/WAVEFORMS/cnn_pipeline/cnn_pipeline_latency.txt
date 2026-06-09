@@ -1,0 +1,5 @@
+FPGA CNN Verification Report
+--------------------------------
+Status : PASS
+Latency : 5 ms
+Throughput : 120 FPS

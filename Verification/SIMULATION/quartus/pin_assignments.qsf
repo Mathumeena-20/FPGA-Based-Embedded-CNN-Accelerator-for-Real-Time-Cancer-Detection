@@ -1,0 +1,3 @@
+
+set_location_assignment PIN_A1 -to clk
+set_location_assignment PIN_B1 -to rst

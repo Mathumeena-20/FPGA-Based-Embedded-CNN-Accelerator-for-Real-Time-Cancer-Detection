@@ -1,0 +1,5 @@
+{
+    "format": "Q8.8",
+    "scale": 0.125,
+    "zero_point": 0
+}

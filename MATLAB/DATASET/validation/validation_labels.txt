@@ -1,0 +1,4 @@
+val_cancer_001.png : Cancer
+val_cancer_002.png : Cancer
+val_normal_001.png : Normal
+val_normal_002.png : Normal

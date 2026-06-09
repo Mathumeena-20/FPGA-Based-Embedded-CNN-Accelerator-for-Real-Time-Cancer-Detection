@@ -1,0 +1,4 @@
+train_cancer_001.png : Cancer
+train_cancer_002.png : Cancer
+train_normal_001.png : Normal
+train_normal_002.png : Normal

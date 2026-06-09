@@ -1,0 +1,10 @@
+cancer_001.png : Cancer
+cancer_002.png : Cancer
+cancer_003.png : Cancer
+cancer_004.png : Cancer
+cancer_005.png : Cancer
+cancer_006.png : Cancer
+cancer_007.png : Cancer
+cancer_008.png : Cancer
+cancer_009.png : Cancer
+cancer_010.png : Cancer

@@ -1,0 +1,13 @@
+filename,type,size
+cancer_gray_001.png,cancer,128x128
+cancer_gray_002.png,cancer,128x128
+cancer_gray_003.png,cancer,128x128
+cancer_gray_004.png,cancer,128x128
+normal_gray_001.png,normal,128x128
+normal_gray_002.png,normal,128x128
+normal_gray_003.png,normal,128x128
+normal_gray_004.png,normal,128x128
+mri_gray_01.png,medical,128x128
+mri_gray_02.png,medical,128x128
+ct_gray_01.png,medical,128x128
+ct_gray_02.png,medical,128x128

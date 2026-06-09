@@ -1,0 +1,5 @@
+{
+    "tests": 1000,
+    "mode": "stress",
+    "seed": 12345
+}

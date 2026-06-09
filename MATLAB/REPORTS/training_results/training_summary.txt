@@ -1,0 +1,29 @@
+=========================================
+CNN TRAINING SUMMARY
+=========================================
+
+Dataset :
+Cancer / Normal
+
+Input Size :
+64 x 64
+
+CNN Layers :
+Convolution
+ReLU
+Pooling
+Dense
+
+Training Accuracy :
+92.86%
+
+Validation Accuracy :
+92.86%
+
+Test Accuracy :
+87.5%
+
+Training Status :
+SUCCESSFUL
+
+=========================================

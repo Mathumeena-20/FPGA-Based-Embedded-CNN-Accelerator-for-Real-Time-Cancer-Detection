@@ -1,0 +1,27 @@
+Project Name:
+Quantized Pipelined FPGA CNN Accelerator
+for Real-Time Cancer Detection
+
+Tools Used:
+- MATLAB
+- Verilog HDL
+- ModelSim
+- Quartus Prime
+
+Features:
+- CNN Cancer Classification
+- FPGA RTL Implementation
+- Pipeline Architecture
+- Timing Optimization
+- RTL Verification
+- UART Streaming
+- Quantized CNN
+- Camera Input
+- Timing Verified FPGA Design
+
+Performance:
+- Fmax : 170.5 MHz
+- Timing Slack : +0.327 ns
+
+Target:
+Real-Time FPGA AI Accelerator

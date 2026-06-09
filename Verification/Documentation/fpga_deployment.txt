@@ -1,0 +1,6 @@
+1. Compile RTL in Quartus
+2. Generate Bitstream
+3. Program FPGA Board
+4. Connect Camera
+5. Run CNN Accelerator
+6. Display Prediction

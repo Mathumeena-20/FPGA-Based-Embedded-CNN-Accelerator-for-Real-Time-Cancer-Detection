@@ -1,0 +1,15 @@
+=========================================
+ASSERTION VERIFICATION REPORT
+=========================================
+
+Assertions Checked : PASS
+
+Reset Verification : PASS
+
+Pipeline Verification : PASS
+
+UART Verification : PASS
+
+Overall Status : PASS
+
+=========================================

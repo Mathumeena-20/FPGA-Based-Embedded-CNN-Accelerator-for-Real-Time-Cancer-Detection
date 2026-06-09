@@ -1,0 +1,24 @@
+=========================================
+FINAL HOLD TIMING REPORT
+=========================================
+
+Project Name : FPGA_CNN_Cancer_Detection
+
+Clock Name   : clk
+
+Timing Model : Slow 1100mV 85C
+
+Hold Slack   : +0.327 ns
+
+TNS          : 0.000
+
+Status       : PASSED
+
+Observation:
+
+Positive hold slack indicates that all
+data paths meet hold timing requirements.
+
+No hold timing violations were observed.
+
+=========================================

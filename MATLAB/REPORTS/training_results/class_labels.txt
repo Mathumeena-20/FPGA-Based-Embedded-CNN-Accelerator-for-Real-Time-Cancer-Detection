@@ -1,0 +1,13 @@
+=========================================
+CNN CLASS LABELS
+=========================================
+
+Class ID : 0
+Class Name : Normal
+
+Class ID : 1
+Class Name : Cancer
+
+Total Classes : 2
+
+=========================================

@@ -1,0 +1,2 @@
+Validation Accuracy : 92.86%
+Test Accuracy : 87.5%

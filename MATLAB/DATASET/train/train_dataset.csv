@@ -1,0 +1,5 @@
+ImageName,Class,Resolution
+train_cancer_001.png,Cancer,256x256
+train_cancer_002.png,Cancer,256x256
+train_normal_001.png,Normal,256x256
+train_normal_002.png,Normal,256x256

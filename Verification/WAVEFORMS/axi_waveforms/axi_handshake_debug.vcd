@@ -1,0 +1,11 @@
+$date
+    May 2026
+$end
+$version
+    FPGA CNN Debug Waveform
+$end
+$timescale 1ns $end
+$scope module top $end
+$var wire 1 ! clk $end
+$upscope $end
+$enddefinitions $end

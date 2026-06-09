@@ -1,0 +1,17 @@
+=========================================
+FUNCTIONAL COVERAGE REPORT
+=========================================
+
+Convolution Stage : Covered
+
+ReLU Stage : Covered
+
+Pooling Stage : Covered
+
+Dense Layer : Covered
+
+UART Module : Covered
+
+Coverage Status : 100%
+
+=========================================

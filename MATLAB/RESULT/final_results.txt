@@ -1,0 +1,23 @@
+=========================================
+FPGA CNN Cancer Detection Final Results
+=========================================
+
+Validation Accuracy : 92.86%
+Test Accuracy       : 87.5%
+
+Fmax                : 170.5 MHz
+Setup Slack         : 4.135 ns
+Hold Slack          : 0.327 ns
+
+RTL Match Accuracy  : 99.5%
+Mean Error          : 0.002480
+
+Pipeline Architecture : ENABLED
+CNN Verification      : PASSED
+RTL Simulation         : SUCCESS
+
+Real-Time Camera Detection : SUCCESS
+Pipeline Architecture      : ENABLED
+
+Project Status : SUCCESSFULLY COMPLETED
+=========================================

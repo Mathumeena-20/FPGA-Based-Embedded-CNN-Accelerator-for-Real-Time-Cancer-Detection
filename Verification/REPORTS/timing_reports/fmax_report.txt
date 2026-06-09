@@ -1,0 +1,25 @@
+=========================================
+FPGA FMAX REPORT
+=========================================
+
+Project Name : FPGA CNN Cancer Detection
+
+Top Module : cnn_soc_top
+
+FPGA Device : Cyclone V (5CGXFC7C7F23C8)
+
+Clock Name : clk
+
+Maximum Frequency (Fmax) : 170.5 MHz
+
+Restricted Fmax : 170.5 MHz
+
+Timing Status : PASSED
+
+Generated From : Quartus Prime Timing Analyzer
+
+Compilation Date : 27-May-2026
+
+=========================================
+END OF REPORT
+=========================================

@@ -1,0 +1,5 @@
+MATLAB vs RTL Verification Log
+===============================
+
+Mean Error = 0.004984
+RTL matches MATLAB successfully

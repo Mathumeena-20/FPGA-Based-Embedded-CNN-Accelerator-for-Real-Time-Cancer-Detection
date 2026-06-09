@@ -1,0 +1,5 @@
+FPGA CNN Report
+-----------------
+Status : PASS
+Resource Utilization : 72%
+Timing Closure : SUCCESS

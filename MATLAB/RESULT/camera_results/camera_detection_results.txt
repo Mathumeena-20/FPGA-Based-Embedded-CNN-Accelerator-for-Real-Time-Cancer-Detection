@@ -1,0 +1,12 @@
+=========================================
+Real-Time Camera CNN Detection Results
+=========================================
+
+Camera Status        : CONNECTED
+Image Capture        : SUCCESS
+CNN Prediction       : SUCCESS
+Prediction Result    : Normal
+
+System Status        : WORKING
+
+=========================================

@@ -1,0 +1,14 @@
+=========================================
+POWER REPORT
+=========================================
+
+Power Analysis Tool :
+Not Performed
+
+Reason :
+FPGA Board Not Available
+
+Status :
+Estimated Only
+
+=========================================

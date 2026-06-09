@@ -1,0 +1,49 @@
+=========================================
+CNN TRAINING LOG
+=========================================
+
+Project :
+FPGA CNN Cancer Detection
+
+Training Date :
+25-May-2026
+
+Dataset :
+Cancer / Normal
+
+Input Image Size :
+64 x 64
+
+CNN Architecture :
+Convolution
+ReLU
+Pooling
+Dense Layer
+
+Training Epochs :
+20
+
+Total Iterations :
+60
+
+Learning Rate :
+0.001
+
+Training Accuracy :
+100%
+
+Validation Accuracy :
+92.86%
+
+Test Accuracy :
+87.50%
+
+Training Status :
+SUCCESSFUL
+
+Model File :
+trained_cnn.mat
+
+=========================================
+END OF TRAINING LOG
+=========================================

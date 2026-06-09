@@ -1,0 +1,6 @@
+
+Simulation Report
+-----------------
+All test cases PASSED
+Latency: 5ms
+Throughput: 120 FPS

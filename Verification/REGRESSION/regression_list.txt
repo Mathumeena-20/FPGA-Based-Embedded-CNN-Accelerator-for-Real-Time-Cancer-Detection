@@ -1,0 +1,3 @@
+cnn_smoke_test
+cnn_random_test
+full_system_test

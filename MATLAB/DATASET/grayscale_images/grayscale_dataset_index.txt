@@ -1,0 +1,12 @@
+1: cancer_gray_001.png
+2: cancer_gray_002.png
+3: cancer_gray_003.png
+4: cancer_gray_004.png
+5: normal_gray_001.png
+6: normal_gray_002.png
+7: normal_gray_003.png
+8: normal_gray_004.png
+9: mri_gray_01.png
+10: mri_gray_02.png
+11: ct_gray_01.png
+12: ct_gray_02.png

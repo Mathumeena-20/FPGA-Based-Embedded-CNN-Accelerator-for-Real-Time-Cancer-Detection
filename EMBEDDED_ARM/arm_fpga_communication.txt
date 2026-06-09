@@ -1,0 +1,15 @@
+ARM Processor sends image data to FPGA CNN accelerator
+through AXI interface.
+
+FPGA performs:
+1. Convolution
+2. ReLU
+3. Pooling
+4. Dense Classification
+
+Prediction result is returned to ARM processor.
+
+ARM displays:
+"Cancer Detected"
+or
+"Normal Tissue"
